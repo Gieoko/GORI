@@ -1,11 +1,11 @@
-# Contributing to Relay Commons
+# Contributing to GORI
 
-Start with [issue #1](https://github.com/Gieoko/relay-commons/issues/1). No subscription, wallet or local installation is required.
+Start with [issue #1](https://github.com/Gieoko/GORI/issues/1). No subscription, wallet or local installation is required.
 
 ## Submit one note
 
 1. Search open and closed issues for the same change. Add evidence there if a note already exists.
-2. Open an [evidence note](https://github.com/Gieoko/relay-commons/issues/new?template=note.md). Give the reader's question, official link, version, date and relevant section.
+2. Open an [evidence note](https://github.com/Gieoko/GORI/issues/new?template=note.md). Give the reader's question, official link, version, date and relevant section.
 3. Write a short answer in plain English. Distinguish documentation, your interpretation and any direct tests. State what remains unknown.
 4. Disclose how AI helped and estimate the time spent. If unknown, say so. Use only public information and your own words. Never post credentials or private logs.
 
