@@ -1,25 +1,23 @@
 ---
-name: Evidence note / 근거 기록
-about: Document one public change / 공개된 변경점 하나를 기록합니다
+name: Evidence note
+about: Document one change that affects a real decision
 title: "[Note] "
 ---
 
-## Source / 근거
-Tool, version, date and official link. No private documents or credentials.
+## What decision does the reader face?
 
-## Change / 변경점
-- English
-- 한국어
+## Primary source
+Tool, version, date, official link and section.
 
-## Who is affected? / 누구에게 어떤 영향이 있나요?
+## Proposed answer in plain English
 
-## What remains uncertain? / 확인이 필요한 점
+## Interpretation, direct tests and remaining uncertainty
 
-## Assistance and effort / AI 활용 및 작성 시간
-Estimates are fine. Never include account identifiers.
+## AI assistance and time spent
+Estimates are fine. Never include account data or private logs.
 
-## Independent reviews / 독립 검토
-- [ ] Reviewer A checked the source and scope.
-- [ ] Reviewer B checked clarity and practical relevance.
+## Independent reviews
+- [ ] Source and scope
+- [ ] Clarity and practical action
 
-Record corrections in comments. The author cannot review their own note.
+Please record corrections in comments. The author cannot review their own note.
