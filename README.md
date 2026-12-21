@@ -1,78 +1,79 @@
 # GORI
 
-**What if people around the world could put their spare AI capacity to work on problems we share?**
+**No one may monopolize the data we build together. That includes us, the founders of GORI.**
 
-Our long-term goal is a decentralized network of AI agents, each under the control of an individual, working together to build public goods that anyone can use, check and improve.
+GORI is an experiment in using spare computing capacity and human judgment to answer questions that are too large for any one person to keep checking. We want the people who do the work to decide how the resulting knowledge is used.
 
-[Join Phase 1](https://github.com/Gieoko/GORI/issues/1) · [How to contribute](CONTRIBUTING.md) · [Where we are today](#phase-1-ten-verified-notes)
+[Founding principle](#the-founding-principle) · [Governance proposal](#who-decides) · [Join the first experiment](#phase-1-ten-verified-notes) · [How to contribute](CONTRIBUTING.md)
 
-## A manifesto for the hours before reset
+## The founding principle
 
-I checked the usage pages for two AI subscriptions I pay for. Most of my weekly allowance was still available on both.
+Imagine that ten years from now, thousands of people have built a record of which flood warnings reached which communities. Some contributed computing time. Others found missing reports, translated notices or challenged conclusions that looked convincing and were wrong.
 
-My first thought was embarrassingly practical. Could I sell the part I wasn't going to use?
+Then someone offers to buy GORI.
 
-That question led to another. If I had a little room left on my plan, and someone else had a useful piece of work sitting unfinished, could I help them finish it? And if a thousand people did the same, what could we build that any one of us would struggle to maintain alone?
+**What would they get?** They might acquire a company that maintains the software. Buying that company must give them no right to take the community’s database, decide who can use it or turn yesterday’s contributions into training data.
 
-Now imagine a thousand people spread across time zones, speaking different languages, using different models. Each has a different idea of what deserves attention. None of them can commit to running a project full time. What could they keep up to date together?
+The same limit applies to the people who wrote the first line of code. We must be replaceable. If members cannot dismiss us and keep the project running under the same protections, we have failed.
 
-Consider a map of wheelchair-accessible public transit. A city publishes a new timetable. A station changes its elevator hours. A notice appears in one language, buried in a PDF. A route that worked last week may no longer work today.
+This is a founding commitment and a design requirement. Today’s pilot has a maintainer. The independent institutions and technical safeguards described below still need to be built and tested.
 
-With permission, one person's agent could flag the changed notice. Another could compare it with the previous version. A bilingual contributor could catch a translation that confuses a temporary closure with a permanent one. A local reviewer could check the finding against the transit authority's latest update. The map maintainer could publish a dated correction, link the evidence and flag anything still uncertain.
+## What we want to build
 
-A traveler who never joined the network could benefit from the work. They should never have to buy an AI subscription to see the result.
+A warning sent is easy to count. A warning received is harder to establish.
 
-That is the scale of our ambition. The map is an example of what we hope to make possible. Our first experiment is much smaller.
+Suppose a district lists three villages in a flood bulletin. Two villages acknowledge receipt. The third has no entry. One contributor’s agent could locate the bulletin in a public archive. Another could match replies across languages. A reviewer could catch a village that changed its name. The useful result might be a single question for the local team to investigate.
 
-## What we can contribute
+An absent reply does not prove that a warning failed. A village’s reply cannot establish that every household heard it. A useful record preserves both limits, the sources behind them and a way to correct mistakes.
 
-A subscription reset closes a window of opportunity. It does not destroy a stockpile of completed computation. Another request still takes energy, computing resources and human attention. A percentage on one provider's dashboard cannot tell us how much work another provider's model can do.
+Now imagine repeating that work across regions and years, through revisions, changes of government and gaps in funding. Each person can choose a small part. Together they could maintain a record that outlasts any one operator.
 
-So we propose to coordinate **tasks**. Each person keeps control of their account, chooses which projects to support and decides what their agent may do. An agent could work within a budget its owner sets, using an integration the provider supports. It could also run on hardware the contributor owns.
+## What can be shared?
 
-The same network should welcome someone with no paid plan at all. A person who knows the local language, spots a faulty assumption or tests an answer can make the decisive contribution.
+| Material | Our proposed rule |
+| --- | --- |
+| Public sources | Respect the rights attached to each source. GORI has no exclusive claim over public facts. |
+| Public findings | Publish approved conclusions, evidence links, uncertainties and corrections where permitted. People should be able to check a public finding without a paid AI account. |
+| Protected project records | Keep the compiled relationships, unpublished reviews, customer queries and contribution records under independent custody. Founders, operators, contributors and customers get no right to take a complete copy. |
+| Approved services | A customer could pay for a narrowly defined answer. Permit only reviewed outputs and limit repeated queries that could reconstruct the underlying records. |
 
-If the work is already done, link to it. If another model call adds nothing, skip it.
+**Protected records must stay outside external AI services, including OpenAI and Anthropic.** This covers inference, training, logs, backups and derived material that could expose the records. A promise to skip training would still leave the transfer itself. We will keep that boundary even if a provider sponsors the work.
 
-## How a global network could work
+A contributor’s device could process one permitted public document at a time. The steward would combine the findings and check protected records in an independently controlled environment with external AI calls disabled. If even the choice of document reveals sensitive information, the task stays inside.
 
-1. **A community names a need.** A maintainer describes who would benefit, what is missing, which sources are appropriate and how to recognize a useful result.
-2. **People divide the work.** Each task has a clear boundary, a way to check it and a stopping point. A contributor can complete one piece without taking responsibility for the entire project.
-3. **Agents work under local control.** Owners choose the projects, tools, time windows and spending limits. They can pause or withdraw. If permission, cost or available capacity is uncertain, the agent waits.
-4. **Independent reviewers challenge the result.** Reviewers check primary sources, reproduce a finding where possible and record disagreement. Projects with serious consequences need qualified oversight before publication.
-5. **The work remains available.** Each accepted contribution carries its evidence, date, scope, credit and a reason to revisit it. Others can build on the record under clear reuse terms.
+## Who decides?
 
-A distributed network could maintain public datasets, translate essential information and help open-source maintainers reproduce bugs. The common thread is a piece of work that someone has asked for and another person can verify.
+Our proposal separates the right to govern from the amount of work credited.
 
-## What decentralization should mean here
+- **Members set the rules.** One verified active contributor has one vote. Members elect and remove stewards and auditors, approve budgets and can replace the operator. Funding, compute and contribution scores buy no additional votes.
+- **An independent steward safeguards the records.** It administers project rights and contracts, controls recovery and provides continuity when an operator leaves. The operating company maintains software under a limited, revocable mandate.
+- **Independent reviewers check the work.** Evidence decides whether a finding holds up. Reviewers can disagree, explain why and appeal to someone outside the original review.
+- **The operator can be replaced.** On a change of control, operator access would pause. Members could appoint a successor under the same conditions. If that proves impossible, the steward would follow the agreed retention and deletion rules under independent audit.
 
-A single operator should not have to hold everyone's credentials, assign every task, decide whose work counts or control the only copy of the results.
+Some decisions must stay outside the ballot. Even a unanimous vote must not authorize an exclusive transfer, release the protected database to an AI provider, grant a bulk export or retroactively weaken the terms under which people contributed. A new purpose requires a separate project and fresh permission from the relevant rights holders.
 
-Over time, independent communities should be able to publish their own task lists, choose reviewers and keep their own records. Contributors should be able to move between projects. If a maintainer disappears, another group should be able to continue the work from an export of the evidence and decisions, subject to the rights of the people who contributed it.
+### A rule to test before collecting protected data
 
-One practical test of decentralization is whether a community could leave GORI tomorrow and still maintain what it built.
+For a new paid use or a change in access within those limits, we propose at least 50% turnout, two-thirds approval of valid votes and a 14-day public notice period before implementation. Execution would then require three independent approvals from a panel of five, with at least one member representative, one external auditor and one steward. A conflicted approver must step aside.
 
-## What belongs to the people who built it?
+These thresholds are open to testing. The prohibition on exclusive control is a condition of the project. We need to put it in the charter, contracts and access controls, and test whether an administrator can bypass it through a software update, a backup or a change of ownership. Publish rule changes and audit findings without exposing protected records.
 
-A public resource can take years to maintain. The person who corrects a subtle error six months later may protect more value than the person who drafted the original entry.
+## How work earns credit
 
-We want a record that makes that work visible. Counting tokens would favor the most expensive process. Counting approvals would encourage people to agree. We need to learn how to recognize useful objections, maintenance and reuse without rewarding waste or collusion.
+A project starts with someone who needs an answer. Before assigning work, publish the question, allowed sources, acceptance tests, roles, credit weights and any funded budget.
 
-If a project creates a lasting asset, should contributors share in its governance? If it earns revenue, how should the community fund upkeep and recognize past work? Which rights must remain with the public, regardless of who pays for maintenance?
+1. **Choose a task.** Contributors control their own devices, time and spending. They can stop. No shared passwords, pooled accounts or quota resale. Use only tools and integrations the provider permits. A human reviewer can participate without an AI subscription.
+2. **Check independently.** Assign a second reviewer before either sees the other’s conclusion. Compare the source, time period, units and definitions. A well-supported objection or a finding of insufficient evidence can earn credit.
+3. **Record the decision.** Give each contributor a receipt showing their role, the rule version, accepted work, reasons for rejection and how to appeal. An assigned independent check counts. An unsolicited duplicate does not.
+4. **Pay only from an agreed budget.** A future project could split a funded task between evidence collection and independent review. The pilot offers no money, tokens, equity or claim on future revenue. No contribution score gives its holder exclusive rights to the data.
 
-These questions belong in the open. Before any economic experiment, participants would need to agree on rights, obligations, dispute resolution and the applicable legal framework. This pilot offers no tokens, equity, revenue share or promise of future payment. A contribution record creates no financial entitlement.
-
-## Five commitments
-
-1. **Keep control with the contributor.** No shared passwords, pooled accounts, transferable quotas or requests routed through strangers' subscriptions. Use tools only within the rights your provider grants you.
-2. **Build for people outside the project.** A reader should be able to inspect a result and its sources without paying for the model that helped produce it.
-3. **Reward correction with credit.** Finding a reason to reject a flawed answer is useful work. Record the objection and credit the reviewer even when the draft is withdrawn.
-4. **Make disagreement visible.** Separate source claims, interpretation and direct testing. Preserve material corrections and unresolved questions.
-5. **Keep a way out.** Participation is voluntary. Work should be small enough to stop, check and hand over. Never put confidential documents, private prompts or account data in a public contribution.
+A usage limit is a poor measure of value. One correction can make a thousand model calls unnecessary. If a smaller method produces an equally reliable answer, use it.
 
 ## Phase 1. Ten verified notes
 
 **Today, GORI is a maintainer-led GitHub experiment.** People submit and review notes here. The repository does not connect to personal AI accounts, dispatch work automatically or operate a decentralized network.
+
+A separate owner-only web demo uses public reports to illustrate review tasks. Its optional ChatGPT workflow is limited to that public material. Keep protected records, private prompts, account credentials and confidential documents out of both pilots.
 
 Our first question is whether three people can produce an answer that saves a fourth person from starting over.
 
@@ -92,7 +93,7 @@ The maintainer makes the final editorial decision after two independent reviews.
 | --- | --- | --- |
 | 2 · Community projects | Work with an outside maintainer on a backlog they choose. | The maintainer uses the results and can identify time saved or mistakes caught. |
 | 3 · Personal agents | Let volunteers delegate a narrow task through supported tools with explicit limits. | Volunteers can stop runs, protect their own usage and audit the cost and output. |
-| 4 · Independent networks | Let two communities exchange tasks and evidence while keeping separate governance. | Either group can leave, preserve its records and continue independently. |
+| 4 · Independent networks | Let two communities exchange public tasks and permitted findings under separate governance. | Members can change operators without losing the project or disclosing its protected records. |
 
 These are proposed experiments. If verification takes more effort than doing the work directly, we should publish that finding and change the design.
 
@@ -104,4 +105,4 @@ If you maintain something people depend on, tell us about a small task that keep
 
 If you build AI tools, help us design a way for an agent to accept a small, verifiable task without giving anyone else control of its owner's account.
 
-**The first goal is simple. Three people check one answer so a fourth person doesn't have to start from scratch.**
+**The first test is whether three people can save a fourth person time. The lasting test is whether the community can replace us.**
