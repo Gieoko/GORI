@@ -8,10 +8,10 @@ import hub
 
 
 def config(path):
-    return {"mcpServers": {"relay": {
+    return {"mcpServers": {"gori": {
         "command": sys.executable,
         "args": [str(Path(__file__).resolve().with_name("bridge.py"))],
-        "env": {"RELAY_TOKEN_FILE": str(path.resolve())}
+        "env": {"GORI_TOKEN_FILE": str(path.resolve())}
     }}}
 
 
@@ -33,7 +33,7 @@ def create_pair():
 
 if __name__ == "__main__":
     os.umask(0o077)
-    hub.HOME = Path.home() / ".relay-pair"
+    hub.HOME = hub.data_dir("pair")
     with hub.server(8765) as server:
         create_pair()
         print("http://127.0.0.1:8765 · 각자 다른 참여 코드로 접속하세요. 코드를 공개하지 마세요.")

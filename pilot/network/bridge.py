@@ -12,7 +12,7 @@ OPS = {
     "release": ("Release your claim without sending any output.", ["id"]),
     "cancel": ("Cancel your own pending request.", ["id"]),
 }
-TOOLS = [dict(name="relay_" + name, description=desc,
+TOOLS = [dict(name="gori_" + name, description=desc,
               inputSchema=dict(type="object", properties={k: {"type": "string"} for k in keys},
                                required=keys, additionalProperties=False))
          for name, (desc, keys) in OPS.items()]
@@ -20,9 +20,9 @@ leases = {}
 
 
 def call(name, args):
-    if not isinstance(name, str) or not name.startswith("relay_"):
+    if not isinstance(name, str) or not name.startswith("gori_"):
         raise ValueError
-    op = name[6:]
+    op = name.removeprefix("gori_")
     if op not in OPS or not isinstance(args, dict) or set(args) != set(OPS[op][1]):
         raise ValueError
     if not all(isinstance(v, str) for v in args.values()):
@@ -46,7 +46,7 @@ def respond(req):
         if version not in ("2024-11-05", "2025-03-26", "2025-06-18", "2025-11-25"):
             version = "2025-06-18"
         obj["result"] = dict(protocolVersion=version, capabilities={"tools": {}},
-                             serverInfo={"name": "relay-pilot", "version": "0.1.0"})
+                             serverInfo={"name": "gori-pilot", "version": "0.1.0"})
     elif method == "ping":
         obj["result"] = {}
     elif method == "tools/list":

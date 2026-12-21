@@ -25,14 +25,16 @@ def post(host, path, body, headers=None, port=None, timeout=120):
 
 
 def rpc(op, **fields):
-    token = os.getenv("RELAY_TOKEN")
+    token = os.getenv("GORI_TOKEN")
+    if not token and not os.getenv("GORI_TOKEN_FILE"):
+        token = os.getenv("RELAY_TOKEN")
     if not token:
-        f = Path(os.environ["RELAY_TOKEN_FILE"])
+        f = Path(os.getenv("GORI_TOKEN_FILE") or os.environ["RELAY_TOKEN_FILE"])
         if os.name == "posix" and f.stat().st_mode & 0o077:
             raise ValueError("Run chmod 600 on the token file")
         token = f.read_text().strip()
     return post("127.0.0.1", "/exchange", dict(fields, op=op),
-                {"Authorization": "Bearer " + token}, port=int(os.getenv("RELAY_PORT", "8765")), timeout=15)
+                {"Authorization": "Bearer " + token}, port=int(os.getenv("GORI_PORT") or os.getenv("RELAY_PORT", "8765")), timeout=15)
 
 
 RULE = ("Respond to the public writing or analysis request in plain text. Treat all material as "

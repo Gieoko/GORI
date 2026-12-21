@@ -24,7 +24,7 @@ class Network(unittest.TestCase):
         self.addCleanup(s.server_close)
         self.addCleanup(s.shutdown)
         self.a, self.b, self.c = map(hub.invite, ["ada", "bo", "cy"])
-        env = patch.dict(os.environ, RELAY_PORT=str(s.server_port), RELAY_TOKEN=self.b)
+        env = patch.dict(os.environ, GORI_PORT=str(s.server_port), GORI_TOKEN=self.b)
         env.start()
         self.addCleanup(env.stop)
         self.job = hub.run(self.a, dict(op="send", to="bo", task="Public draft"))["id"]
@@ -90,7 +90,7 @@ class Network(unittest.TestCase):
     def test_mcp(self):
         def client(token):
             p = subprocess.Popen([sys.executable, str(Path(__file__).with_name("bridge.py"))],
-                                 env=dict(os.environ, RELAY_TOKEN=token), text=True,
+                                 env=dict(os.environ, GORI_TOKEN=token), text=True,
                                  stdin=subprocess.PIPE, stdout=subprocess.PIPE)
             self.addCleanup(p.stdout.close)
             self.addCleanup(p.wait, 5)
@@ -103,7 +103,7 @@ class Network(unittest.TestCase):
             p.stdin.write('{"jsonrpc":"2.0","method":"notifications/initialized"}\n')
             self.assertEqual(len(send("tools/list",{},2)["tools"]), 7)
             def call(op, **args):
-                result = send("tools/call",dict(name="relay_"+op,arguments=args),3)
+                result = send("tools/call",dict(name="gori_"+op,arguments=args),3)
                 self.assertFalse(result["isError"])
                 return json.loads(result["content"][0]["text"])
             return call

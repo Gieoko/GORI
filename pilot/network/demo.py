@@ -20,7 +20,7 @@ def demo(provider, model):
 
                 def roundtrip(sender, receiver, name, task, parent=None):
                     key = hub.run(sender, dict(op="send", to=name, task=task, parent=parent))["id"]
-                    env = dict(os.environ, RELAY_PORT=str(s.server_port), RELAY_TOKEN=receiver)
+                    env = dict(os.environ, GORI_PORT=str(s.server_port), GORI_TOKEN=receiver)
                     subprocess.run([sys.executable, str(Path(__file__).with_name("agent.py")),
                                     key, provider, model, "--yes"], env=env, check=True)
                     result = hub.run(sender, dict(op="get", id=key))

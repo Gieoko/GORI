@@ -1,4 +1,4 @@
-"""Offline review handoff for Relay Commons. Python 3.9+, standard library."""
+"""Offline review handoff for GORI. Python 3.9+, standard library."""
 import argparse
 import hashlib
 import json

@@ -10,7 +10,13 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-HOME = Path(os.getenv("RELAY_HOME", Path.home() / ".relay-pilot"))
+def data_dir(kind):
+    current = Path.home() / (".gori-" + kind)
+    legacy = Path.home() / (".relay-" + kind)
+    return legacy if not current.exists() and (legacy / "hub.sqlite3").is_file() else current
+
+
+HOME = Path(os.getenv("GORI_HOME") or os.getenv("RELAY_HOME") or data_dir("pilot"))
 LIMIT = 12000
 LEASE = 600
 
