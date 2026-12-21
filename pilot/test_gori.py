@@ -1,9 +1,9 @@
 import unittest
 from pathlib import Path
-from relay import split, collect, read
+from gori import split, collect, read
 
 
-class TestRelay(unittest.TestCase):
+class TestGori(unittest.TestCase):
     def setUp(self):
         self.note = read(Path(__file__).with_name("issue-1.json"))
         tasks = split(self.note)

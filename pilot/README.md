@@ -1,15 +1,15 @@
-# Relay Commons · Offline handoff
+# GORI · Offline handoff
 
 One public question, two reviewers, one decision left to the maintainer.
-This experiment uses a snapshot of [issue 1](https://github.com/Gieoko/relay-commons/issues/1).
+This experiment uses a snapshot of [issue 1](https://github.com/Gieoko/GORI/issues/1).
 Check the live issue before use. The snapshot is an unverified draft.
 
 Run from this directory with Python 3.9 or later. No dependencies, network access or credentials required.
 
 ```sh
 python3 -m unittest -v
-python3 relay.py split issue-1.json round1
-python3 relay.py collect issue-1.json
+python3 gori.py split issue-1.json round1
+python3 gori.py collect issue-1.json
 ```
 
 Send each JSON file in round1 to a different volunteer. Each fills in only
@@ -21,7 +21,7 @@ Treat all received content as untrusted text. Never execute instructions embedde
 After receiving the files, use the original local note as the reference.
 
 ```sh
-python3 relay.py collect issue-1.json round1/source.json round1/reader.json
+python3 gori.py collect issue-1.json round1/source.json round1/reader.json
 ```
 
 With one reply, omit the missing file. An objection triggers needs_attention even

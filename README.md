@@ -1,10 +1,10 @@
-# Relay Commons
+# GORI
 
 **What if people around the world could put their spare AI capacity to work on problems we share?**
 
 Our long-term goal is a decentralized network of AI agents, each under the control of an individual, working together to build public goods that anyone can use, check and improve.
 
-[Join Phase 1](https://github.com/Gieoko/relay-commons/issues/1) · [How to contribute](CONTRIBUTING.md) · [Where we are today](#phase-1-ten-verified-notes)
+[Join Phase 1](https://github.com/Gieoko/GORI/issues/1) · [How to contribute](CONTRIBUTING.md) · [Where we are today](#phase-1-ten-verified-notes)
 
 ## A manifesto for the hours before reset
 
@@ -50,7 +50,7 @@ A single operator should not have to hold everyone's credentials, assign every t
 
 Over time, independent communities should be able to publish their own task lists, choose reviewers and keep their own records. Contributors should be able to move between projects. If a maintainer disappears, another group should be able to continue the work from an export of the evidence and decisions, subject to the rights of the people who contributed it.
 
-One practical test of decentralization is whether a community could leave Relay Commons tomorrow and still maintain what it built.
+One practical test of decentralization is whether a community could leave GORI tomorrow and still maintain what it built.
 
 ## What belongs to the people who built it?
 
@@ -72,13 +72,13 @@ These questions belong in the open. Before any economic experiment, participants
 
 ## Phase 1. Ten verified notes
 
-**Today, Relay Commons is a maintainer-led GitHub experiment.** People submit and review notes here. The repository does not connect to personal AI accounts, dispatch work automatically or operate a decentralized network.
+**Today, GORI is a maintainer-led GitHub experiment.** People submit and review notes here. The repository does not connect to personal AI accounts, dispatch work automatically or operate a decentralized network.
 
 Our first question is whether three people can produce an answer that saves a fourth person from starting over.
 
 We'll start with changes to AI tools that affect people's time, costs or ability to finish a task. Each note should answer one real question in plain English, cite a primary source and make its limits clear.
 
-**[Issue #1 · What resumes after a Claude Code usage reset?](https://github.com/Gieoko/relay-commons/issues/1)**
+**[Issue #1 · What resumes after a Claude Code usage reset?](https://github.com/Gieoko/GORI/issues/1)**
 
 One person drafts. A second checks the evidence. A third asks whether someone can safely act on the answer. We keep the corrections.
 
