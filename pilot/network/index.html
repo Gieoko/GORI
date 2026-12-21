@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay Commons · 작업함</title>
+<link rel="stylesheet" href="/ui.css">
+<header><strong><i>↗</i> Relay Commons</strong><span id="identity">Private pilot</span></header>
+<main>
+<section id="login">
+<small>개인 AI 연결 실험</small>
+<h1>내 작업함 열기</h1>
+<p>운영자가 발급한 참여 코드로 접속하세요.<br>AI 서비스의 API 키는 입력하지 마세요.</p>
+<form id="join"><input id="token" type="password" autocomplete="off" placeholder="참여 코드" required><button>접속</button></form>
+</section>
+<div id="desk" hidden>
+<div class="row"><h1>작업함</h1><button class="light" id="reload">새로고침</button><button id="exit" class="light">나가기</button></div>
+<div class="columns"><aside>
+<form id="send"><label>받는 사람<select id="peer" required></select></label>
+<label>요청 내용<textarea id="task" required maxlength="12000" placeholder="공개 가능한 자료와 요청 사항만 입력하세요."></textarea></label>
+<div class="row"><button>작업 보내기</button><button class="light" type="reset">비우기</button></div></form>
+<h2>최근 작업</h2><div id="jobs"></div></aside>
+<section id="detail">작업을 선택하면 요청과 결과를 확인할 수 있어요.</section></div>
+</div><p id="notice" role="status"></p>
+</main>
+<script src="/ui.js"></script>
+</html>
