@@ -2,59 +2,82 @@
 
 **What could we build together with the AI access we already pay for?**
 
-Many of us pay for AI plans and reach the end of the week with room to spare. Meanwhile, useful public work sits unfinished. A change in a tool goes undocumented in another language. A volunteer has time to check a fact but no time to read a hundred release notes.
+[Review the first contribution](https://github.com/Gieoko/relay-commons/issues/1) · [How to contribute](CONTRIBUTING.md)
 
-We want to connect those two problems, one small contribution at a time.
+## A manifesto for the hours before reset
 
-Our first experiment is a public, bilingual record of changes to AI tools that affect people who rely on them. A contributor finds one change, explains what it means in plain language and links the primary source. Two other people check it. Anyone should be able to use the result without buying an AI subscription.
+I checked the usage pages for two AI subscriptions I pay for. Most of my weekly allowance was still available on both.
 
-**Our measure of success is useful work someone else can verify and reuse.** Unused allowance does not mean idle hardware or zero-cost computing. Every new request consumes resources. If a task needs no AI, skip the AI. If nobody needs the result, skip the task.
+My first thought was embarrassingly practical. Could I sell the part I wasn't going to use?
 
-## How we work
+That question led to another. If I had a little room left on my plan, and someone else had a useful piece of work sitting unfinished, could I help them finish it? And if a thousand people did the same, what could we build that any one of us would struggle to maintain alone?
 
-- Use your own tools within their permitted scope. No credentials, session access, resale or pooled accounts.
-- Keep sources public and personal data out. A short paraphrase and a link are enough.
-- Credit the people who find mistakes as well as the people who draft entries.
-- Leave a public correction trail. Make uncertainty visible.
-- No token sale, equity, payouts or promises of future rewards. Pilot points are for testing only.
+Relay Commons is an invitation to find out.
 
-## Pilot 01 — Can three people produce one reliable note?
+## The work that falls between us
 
-**First question** · Does a workflow resume after an AI usage limit resets?
+A volunteer maintains a guide that thousands of people depend on. A tool changes on Friday. The old instructions still look perfectly reasonable on Monday.
 
-Start with [Claude Code v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352). Find the passage about workflow agents. Explain what the release changes and what a user still needs to check. Do not infer that every interrupted job is safe to retry.
+One person notices the change. Another knows where the original decision was documented. A third has spent an afternoon following the old instructions and can explain exactly where they break. Today those three observations might end up in separate private chats. The next person starts again.
 
-Open an issue or propose a note using the template below. Ask two people other than the author to check the source independently. One checks accuracy and scope. The other checks whether someone can act on the explanation. Record disagreements and revise before accepting. The maintainer makes the final call in this first pilot.
+Imagine opening the guide on Monday and finding a correction, a link to the source, the date it was checked and a clear note about what nobody has tested yet.
 
-~~~markdown
-### Tool, version and date
-### Primary source and relevant section
-### What changed in plain English
-### 한국어로 쉽게 설명한 변경점
-### Who is affected and what to check
-### What the source does not establish
-### AI assistance, if any
-### Reviewer notes and corrections
-~~~
+That small difference is what we mean by a commons. Someone you will never meet can pick up where you left off.
 
-Start with ten notes. Record preparation time, review time, corrections and actual examples of reuse. Compare with writing the same notes directly. Publish the results even if coordination costs more time than it saves.
+## What actually expires
 
----
+When a subscription resets, the subscriber loses an opportunity to use part of a plan. A pile of computed answers has not gone to waste. A new request still takes electricity, computing capacity and somebody's attention.
 
-## 한국어 선언문
+That distinction changes the design.
 
-매주 초기화되는 AI 사용 한도가 있다. 한편 누군가 해주면 좋겠지만, 시간을 내서 맡을 사람이 없어 계속 밀리는 일도 있다.
+We start with a useful question. We look for work someone has already done. Only then do we decide whether another model call is worth making. Some days the right number of new calls will be zero.
 
-우리는 이 둘을 연결해 보려 한다.
+A person with ten minutes and a good eye for a misleading claim can contribute as much as someone with the most expensive plan.
 
-누군가는 흩어진 자료에서 중요한 변화 하나를 찾는다. 다른 사람은 원문을 대조해 틀린 부분을 고친다. 또 다른 사람은 그 내용을 자기 언어로 쉽게 풀어 쓴다. 그렇게 만든 기록은 AI를 구독하지 않는 사람도 읽고 활용할 수 있게 공개한다.
+## What we want to build
 
-한도가 남았다고 꼭 다 쓸 필요는 없다. 새 요청에는 자원이 든다. 우리에게 중요한 건 누군가가 그 결과를 믿고 다시 쓸 수 있는가다.
+Picture a public list of small, unfinished tasks. Each one names a beneficiary, the evidence needed to finish it and a condition for stopping. A contributor chooses a task and decides how much time or AI access to spend. Their account stays under their control.
 
-첫 목표는 작다. 세 사람이 한 문장을 함께 확인하고, 네 번째 사람이 같은 조사를 반복할 필요가 없게 만드는 것.
+One person might use an assistant to compare two versions of a public document. Another might reproduce a software bug. Someone else might catch a confident answer that quietly changed the meaning of the source.
 
-**첫 참여 방법** — 위 공식 릴리스에서 작업 재개 관련 변경점을 찾아 한국어와 영어로 한 문장씩 적어 보자. 적용 범위가 어디까지인지, 여전히 확인할 점은 무엇인지도 남긴다. 다른 두 사람이 원문과 실용성을 검토한다. 잘못된 결론을 막아낸 사람도 기여자로 기록한다.
+The shared record should make all three contributions visible. It should also tell a future reader when the answer needs another look.
 
-현재는 실험 단계다. 계정이나 사용권을 공유하지 않는다. 참여 점수에 지분이나 수익을 약속하지 않는다. 기록 열 건을 만든 뒤 작성과 검증에 든 시간, 수정된 오류, 실제 재사용 사례를 함께 공개하자.
+In time, a personal assistant could pick up suitable tasks within limits its owner sets. That would require supported integrations, clear permission and reliable cost controls. Today, participation happens through GitHub issues and human review.
 
-[How to contribute · 참여 안내](CONTRIBUTING.md)
+## Five commitments
+
+1. **Keep control with the contributor.** No shared passwords, pooled accounts, transferable quotas or requests routed through strangers' subscriptions. Use tools only within the rights your provider grants you.
+2. **Build for people outside the project.** A reader should be able to inspect a result and its sources without paying for the model that helped produce it.
+3. **Reward correction with credit.** Finding a reason to reject a flawed answer is useful work. Record the objection and credit the reviewer even when the draft is withdrawn.
+4. **Make disagreement visible.** Separate source claims, interpretation and direct testing. Preserve material corrections and unresolved questions.
+5. **Keep a way out.** Participation is voluntary. Work should be small enough to stop, check and hand over. Never put confidential documents, private prompts or account data in a public contribution.
+
+## Who gets to decide?
+
+If a community builds something that lasts, who should decide what happens to it? Who chooses the next project? If the work eventually earns revenue, what claim should the people who created, checked and maintained it have?
+
+These are open questions. We want contributors to help shape the answers while the rules are still easy to change.
+
+For this pilot, the maintainer makes the final editorial decision after two independent reviews. Anyone can challenge a decision in the issue or propose a rule change in a pull request. The first test of shared governance is whether a newcomer can correct the maintainer and leave a visible record of why the decision changed.
+
+This pilot is centrally maintained. We have no token sale, equity allocation, revenue-sharing agreement or promise of future payment. A contribution record is an acknowledgement of work. It creates no financial entitlement.
+
+## The first ten notes
+
+We'll start with changes to AI tools that affect people's time, costs or ability to finish a task. Each note should answer one real question in plain English, cite a primary source and make its limits clear.
+
+**[Issue #1 · What resumes after a Claude Code usage reset?](https://github.com/Gieoko/relay-commons/issues/1)**
+
+One person drafts. A second checks the evidence. A third asks whether someone can safely act on the answer. We keep the corrections.
+
+For each note, we want to record the time spent drafting and reviewing, errors caught, and examples of someone using the result. Where possible, we'll compare that effort with one person answering the same question directly. Ten accepted notes are enough for a first retrospective, even if the conclusion is that coordinating the work cost more than it saved.
+
+If this works, we can try harder problems. Outdated accessibility guides. Public information that needs translation. Maintenance work that open-source volunteers keep postponing.
+
+## An invitation
+
+If you have five minutes, read the first issue and tell us where the explanation could be wrong.
+
+If you maintain something people depend on, tell us about a small task that keeps slipping to the bottom of your list. Tell us who would benefit and how a stranger could check the result.
+
+**The first goal is simple. Three people check one answer so a fourth person doesn't have to start from scratch.**
